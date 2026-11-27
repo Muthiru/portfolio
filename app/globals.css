@@ -323,6 +323,55 @@ h2 {
   border-color: var(--text);
 }
 
+/* Tech stack */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.skills-group {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.skills-group-label {
+  margin-bottom: 14px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.skill-item i {
+  font-size: 14px;
+}
+
 /* How I Work Section */
 .how-i-work-grid {
   display: grid;
@@ -526,23 +575,34 @@ h2 {
 }
 
 .project-card-title {
+  min-width: 0;
   font-size: 18px;
   font-weight: 600;
   margin: 0;
   color: var(--text);
   flex: 1;
+  overflow-wrap: anywhere;
 }
 
 .project-card-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  gap: 5px;
+  min-height: 32px;
+  padding: 0 8px;
   border-radius: var(--radius-sm);
   color: var(--text-muted);
   transition: all 0.2s ease;
   flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.project-card-metric {
+  margin: 0;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .project-card-link:hover {
@@ -1118,14 +1178,16 @@ h2 {
 footer {
   padding: 40px 2rem;
   border-top: 1px solid var(--border);
-  color: var(--text-muted);
+  color: var(--text-secondary);
   font-family: var(--mono);
   font-size: 13px;
   text-align: center;
 }
 
 footer a {
-  color: var(--text-secondary);
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 footer a:hover {
@@ -1164,6 +1226,10 @@ footer a:hover {
 }
 
 @media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
   nav {
     padding: 0 1.5rem;
   }
@@ -1190,7 +1256,7 @@ footer a:hover {
   }
   
   section {
-    padding: 80px 1.5rem;
+    padding: 36px 1.5rem;
   }
   
   section:first-of-type {

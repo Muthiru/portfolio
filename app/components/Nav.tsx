@@ -6,6 +6,7 @@ import { trackEvent, AnalyticsEvents } from '@/app/lib/analytics';
 const navItems = [
   { href: '#about', label: 'about' },
   { href: '#work', label: 'work' },
+  { href: '#skills', label: 'skills' },
   { href: '#experience', label: 'experience' },
   { href: '#contact', label: 'contact' },
 ];

@@ -65,14 +65,18 @@ export default function Projects() {
                     className="project-card-link"
                     target="_blank" 
                     rel="noopener noreferrer"
-                    aria-label={`View ${project.name} live`}
+                    aria-label={`View ${project.name} live demo`}
                     onClick={() => trackEvent(AnalyticsEvents.PROJECT_CLICK, { project: project.name })}
                   >
                     {externalLinkGlyph}
+                    <span>Live demo</span>
                   </a>
                 )}
               </div>
               <p className="project-card-description">{project.headline ?? project.description}</p>
+              {project.metric && (
+                <p className="project-card-metric">{project.metric}</p>
+              )}
               {project.impact && (
                 <p className="project-card-impact">{project.impact}</p>
               )}

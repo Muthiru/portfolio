@@ -7,7 +7,7 @@ const profilePhoto = '/Daniel.jpeg';
 export default function About() {
   return (
     <section id="about" className="fade-in" suppressHydrationWarning>
-      <h2>Who I am</h2>
+      <h2>About me</h2>
       <div className="divider"></div>
       <div className="about-grid">
         <div>

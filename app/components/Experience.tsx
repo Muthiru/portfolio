@@ -1,16 +1,18 @@
 const experiences = [
   {
     type: 'work',
-    period: 'Jul 2025 — May 2026',
+    period: 'Jul 2025 — Jun 2026',
     role: 'Full Stack Developer',
     company: 'PRIOT Digital Systems',
     location: 'Maribor, Slovenia (Remote)',
-    description: 'Promoted from Intern to Part‑Time Developer based on performance.',
+    description: 'Promoted from Intern to Part‑Time Developer based on performance. Delivered full-stack features across inventory management, payment workflows, and document automation.',
     achievements: [
+      'Built an inventory management system to organize stock and support day-to-day inventory workflows',
+      'Contributed to a platform that helps users monitor agricultural land sale offers in Slovenia through location filters and email alerts',
       'Integrated Google OAuth 2.0 and Stripe API payment workflows, writing server‑side routes and running functional tests',
       'Built automated PDF extraction pipeline using Gemini API and Firestore, cutting manual processing time by ~60%',
       'Rebuilt React components with Tailwind CSS, testing layouts across mobile, tablet, and desktop breakpoints',
-      'Contributed to code reviews and bug triage in an Agile sprint workflow'
+      'Contributed to code reviews and bug triage in an Agile sprint workflow',
     ]
   },
   {
@@ -19,7 +21,7 @@ const experiences = [
     role: 'BSc Computer Science',
     company: 'John Paul II Catholic University of Lublin',
     location: 'Poland',
-    description: 'Completed a Computer Science degree focused on full‑stack development, software engineering, and applied AI/ML alongside part‑time professional development work. Built a portfolio of solo projects spanning web platforms, automated trading systems and computer vision.',
+    description: 'Completed a Computer Science degree with a 4.5/5 GPA, focused on full‑stack development, software engineering, and applied AI/ML alongside part‑time professional development work. Built a portfolio of solo projects spanning web platforms, automated trading systems, and computer vision.',
     achievements: []
   }
 ];

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     images: [
       {
-        url: '/og-image.png',
+        url: '/opengraph-image',
         width: 1200,
         height: 630,
         alt: 'Daniel Njama - Full Stack Developer',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Daniel Njama – Full Stack Developer',
     description: 'Full Stack Developer specializing in React, TypeScript, Node.js, and Python',
-    images: ['/og-image.png'],
+    images: ['/opengraph-image'],
     creator: '@danielnjama',
   },
   robots: {
