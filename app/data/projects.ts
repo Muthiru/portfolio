@@ -16,12 +16,33 @@ export type Project = {
   problem?: string;
   solution?: string;
   outcomes?: string[];
-  preview?: 'livestock' | 'commerce' | 'wellness' | 'vision' | 'trading';
   screenshot?: string;
   screenshotAlt?: string;
 };
 
 export const projects: Project[] = [
+  {
+    name: 'E2E Apply',
+    description: 'An AI-powered job application platform that helps candidates assess roles, tailor application documents, and track each application through its outcome.',
+    language: 'TypeScript',
+    repoUrl: 'https://github.com/Muthiru/E2EApply',
+    demoUrl: 'https://e2e-apply.vercel.app/',
+    tags: ['featured', 'web', 'typescript', 'ai'],
+    featured: true,
+    updatedAt: '2026-11-27',
+    headline: 'AI-powered job application platform, from job discovery to outcome tracking.',
+    role: 'Solo full-stack build',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'Clerk', 'Gemini'],
+    impact: 'Helps job seekers evaluate role fit, prepare tailored applications, and keep the full application process organized.',
+    outcomes: [
+      'Built job tracking with structured role, company, location, salary, and requirements data.',
+      'Created a candidate profile that powers honest job match scoring.',
+      'Added tailored CV and cover letter generation based on the candidate’s saved experience.',
+      'Designed application status history to track progress from submission through outcome.',
+    ],
+    screenshot: '/e2eApply.png',
+    screenshotAlt: 'E2E Apply landing page showing job matching, tailored documents, and application tracking',
+  },
 {
     name: 'LiveStocka',
     description: "Turns scattered paper and spreadsheet livestock records into one searchable system for health history, breeding lineage, and farm-management workflows. I designed the data model around the actual relationships a farm needs to track - an animal's lineage, vet visits, and breeding history all reference each other instead of living in separate disconnected sheets.",
@@ -44,7 +65,6 @@ export const projects: Project[] = [
       'Built real-time dashboard views for cattle profiles, health events, milk production, breeding status, and genetic lineage.',
       'Validated the main data flows so records stay consistent across the platform.',
     ],
-    preview: 'livestock',
     screenshot: '/Livestocka.png',
     screenshotAlt: 'LiveStocka dashboard screenshot',
   },
@@ -70,7 +90,6 @@ export const projects: Project[] = [
       'Streamed live market data over WebSocket with caching and CSV performance logs.',
       'Deployed the workflow on Google Cloud Platform for continuous monitoring.',
     ],
-    preview: 'trading',
   },
   {
     name: 'Ml-project',
@@ -94,7 +113,6 @@ export const projects: Project[] = [
       'Delivered a PyQt5 desktop app with batch video annotation and performance reporting.',
       'Used Kaggle dataset integration to make the validation process repeatable.',
     ],
-    preview: 'vision',
   },
   {
     name: 'Jamiejo',
@@ -118,44 +136,45 @@ export const projects: Project[] = [
   },
   {
     name: 'SecureEcommercePayment',
-    description: 'E-commerce payment security project with a deployed Vercel demo.',
+    description: 'A PHP checkout prototype that demonstrates layered e-commerce security, including Stripe card tokenization, Content Security Policy nonces, and Subresource Integrity checks.',
     language: 'PHP',
     repoUrl: 'https://github.com/Muthiru/SecureEcommercePayment',
     demoUrl: 'https://secure-ecommerce-payment.vercel.app',
     tags: ['web', 'php'],
     updatedAt: '2026-06-01',
-    headline: 'Payment-focused e-commerce security project with a live demo.',
-    role: 'Security-minded web build',
-    stack: ['PHP', 'Web security', 'Payments', 'Vercel'],
-    impact: 'Highlights interest in secure transaction flows and the edge cases around checkout behavior.',
+    headline: 'PHP checkout demo using Stripe tokenization and browser security controls to reduce card-data exposure and block common attacks.',
+    role: 'PHP security prototype',
+    stack: ['PHP', 'Stripe Elements', 'CSP Nonces', 'SRI', 'Security Headers'],
+    impact: 'Demonstrates defenses against XSS, malicious third-party scripts, and clickjacking. Academic demo only; it does not process real payments.',
     outcomes: [
-      'Built a deployed payment-security concept for e-commerce workflows.',
-      'Focused the project around trust, validation, and transaction safety.',
-      'Packaged the work as a reviewable live demo.',
+      'Integrated Stripe Elements so card data bypasses the merchant server and the server receives a token instead of a card number.',
+      'Generated per-request CSP nonces and security headers to restrict unauthorized scripts and framing.',
+      'Added Subresource Integrity hashes to verify externally hosted assets.',
+      'Included browser simulations for XSS, Magecart-style script injection, and clickjacking.',
     ],
-    preview: 'commerce',
     screenshot: '/secure-ecommerce-payment.png',
     screenshotAlt: 'SecureEcommercePayment web project screenshot',
   },
   {
     name: 'Steny',
-    description: 'JavaScript web application with interactive UI components and responsive design.',
+    description: 'Marketing and conversion website for Steny Realtors that explains how client contributions are held in individual trust accounts and how project funds are managed.',
     language: 'JavaScript',
     repoUrl: 'https://github.com/Muthiru/Steny',
     demoUrl: 'https://steny.vercel.app',
     tags: ['web', 'javascript'],
     updatedAt: '2026-04-27',
-    headline: 'Interactive JavaScript web app with modern UI patterns.',
+    headline: 'A real estate marketing site centered on transparent, trust-based client contributions.',
     role: 'Frontend development',
-    stack: ['JavaScript', 'HTML5', 'CSS3', 'Vercel'],
-    impact: 'Demonstrates frontend development skills with deployed production code.',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Lucide React'],
+    impact: 'Makes the contribution and approval process clear to prospective real estate clients.',
     outcomes: [
-      'Built and deployed a responsive web application.',
-      'Implemented interactive UI components with vanilla JavaScript.',
-      'Optimized for performance and cross-browser compatibility.',
+      'Explained individual trust accounts and the safeguards described under the Trustee Act (Cap 167).',
+      'Clarified that project spending requires written client approval.',
+      'Explained that unspent contributions can be withdrawn with 30 days’ notice.',
+      'Built a conversion-focused marketing site with React and Vite.',
     ],
     screenshot: '/Steny.png',
-    screenshotAlt: 'Steny web application screenshot',
+    screenshotAlt: 'Steny Realtors marketing website screenshot',
   },
   {
     name: 'student-wellness-app',
@@ -174,7 +193,6 @@ export const projects: Project[] = [
       'Used TypeScript to keep the app structure maintainable.',
       'Built around clarity, accessibility, and practical user needs.',
     ],
-    preview: 'wellness',
   },
   {
     name: 'Marvel',
@@ -192,7 +210,6 @@ export const projects: Project[] = [
       'Implemented responsive layouts that work across mobile and desktop.',
       'Used CSS animations and transitions for enhanced user experience.',
     ],
-    preview: 'commerce',
     screenshot: '/Marvel.png',
     screenshotAlt: 'Marvel fan website screenshot',
   },
@@ -212,7 +229,6 @@ export const projects: Project[] = [
       'Implemented search and type-based filtering functionality.',
       'Created detailed creature profile pages with stats and abilities.',
     ],
-    preview: 'commerce',
     screenshot: '/Pokemon.png',
     screenshotAlt: 'Pokemon database website screenshot',
   },
@@ -232,7 +248,6 @@ export const projects: Project[] = [
       'Built visitor information sections with maps and accommodation guides.',
       'Implemented responsive design for mobile and desktop travelers.',
     ],
-    preview: 'wellness',
   },
   {
     name: 'Daniel-Cipher',
@@ -251,7 +266,6 @@ export const projects: Project[] = [
       'Designed encryption/decryption functions with proper bit manipulation.',
       'Tested cipher against common cryptographic attack vectors.',
     ],
-    preview: 'vision',
   },
   {
     name: 'Muthiru',

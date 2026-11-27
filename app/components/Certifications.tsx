@@ -49,7 +49,7 @@ export default function Certifications() {
               )}
               <div className="certification-content">
                 <div className="certification-header">
-                  <h4 className="certification-name">{cert.title}</h4>
+                  <h3 className="certification-name">{cert.title}</h3>
                   {cert.credentialUrl && (
                     <a 
                       href={cert.credentialUrl} 

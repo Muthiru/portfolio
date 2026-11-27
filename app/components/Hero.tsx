@@ -7,8 +7,12 @@ export default function Hero() {
         <h1 className="hero-name">Daniel Njama</h1>
         <p className="hero-title">Full Stack Developer</p>
         <p className="hero-desc">
-          I build scalable systems from the ground up. By engineering secure backends and automating complex workflows.
+          I build full-stack web applications, SaaS products, and AI-powered tools, from polished interfaces to reliable backend systems.
         </p>
+        <div className="btn-group hero-actions" style={{ justifyContent: 'center' }}>
+          <a className="btn btn-primary" href="#work">Explore my work</a>
+          <a className="btn btn-outline" href="#contact">Get in touch</a>
+        </div>
       </div>
     </section>
   );

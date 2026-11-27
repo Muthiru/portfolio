@@ -2,6 +2,7 @@
 import Nav from './components/Nav';
 import Hero from './components/Hero';
 import About from './components/About';
+import Skills from './components/Skills';
 import HowIWork from './components/HowIWork';
 import dynamic from 'next/dynamic';
 import Experience from './components/Experience';
@@ -55,6 +56,7 @@ export default function Home() {
         <HowIWork />
         <About />
         <Projects />
+        <Skills />
         <Experience />
         <Certifications />
         <Contact />

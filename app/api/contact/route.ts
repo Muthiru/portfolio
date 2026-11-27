@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { z } from 'zod';
+import { CONTACT_FORM_RECIPIENT_EMAIL } from '@/app/lib/site';
 
 // Simple in-memory rate limiting (for production, use Redis/Upstash)
 const rateLimitMap = new Map<string, { count: number; resetTime: number }>();
@@ -65,7 +66,7 @@ export async function POST(request: NextRequest) {
     // Send email via Resend
     await resend.emails.send({
       from: process.env.EMAIL_FROM || 'Portfolio <onboarding@resend.dev>',
-      to: 'njamadaniel3@gmail.com',
+      to: CONTACT_FORM_RECIPIENT_EMAIL,
       subject: `New message from ${name}`,
       replyTo: email,
       html: `

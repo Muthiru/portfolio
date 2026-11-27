@@ -7,20 +7,20 @@ const profilePhoto = '/Daniel.jpeg';
 export default function About() {
   return (
     <section id="about" className="fade-in" suppressHydrationWarning>
-      <h2>Who I am</h2>
+      <h2>About me</h2>
       <div className="divider"></div>
       <div className="about-grid">
         <div>
           <div className="about-text">
             <p>
-              I completed my BSc in Computer Science at John Paul II Catholic University of Lublin. Alongside my degree, I was shipping production work as a full-stack developer at PRIOT Digital Systems - SaaS workflows, API integrations, billing, and document automation.
+              I completed my BSc in Computer Science at John Paul II Catholic University of Lublin. I&apos;m a full-stack developer who has shipped production work at PRIOT Digital Systems, including SaaS workflows, API integrations, billing, and document automation.
             </p>
             <p>
-              Outside coursework and client work, I build things that need to hold up: a livestock management platform, a live-market trading bot,e-commerce websites and computer vision experiments. I&apos;d rather learn what a problem actually needs than reach for the first familiar tool.
+              I build full-stack products that solve practical problems, from E2E Apply, an AI-powered job application platform, to a livestock management system and e-commerce websites. I&apos;ve also explored real-time trading automation and computer vision, choosing the tools that fit each problem.
             </p>
           </div>
           <div className="about-facts">
-            <div className="fact-chip">Lublin, Poland</div>
+            <div className="fact-chip">Warsaw, Poland</div>
             <div className="fact-chip">BSc Computer Science</div>
             <div className="fact-chip">Open to full-time roles</div>
           </div>
