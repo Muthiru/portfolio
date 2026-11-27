@@ -16,12 +16,34 @@ export type Project = {
   problem?: string;
   solution?: string;
   outcomes?: string[];
-  preview?: 'livestock' | 'commerce' | 'wellness' | 'vision' | 'trading';
+  preview?: 'livestock' | 'commerce' | 'wellness' | 'vision' | 'trading' | 'apply';
   screenshot?: string;
   screenshotAlt?: string;
 };
 
 export const projects: Project[] = [
+  {
+    name: 'E2E Apply',
+    description: 'An AI-powered job application platform that helps candidates assess roles, tailor application documents, and track each application through its outcome.',
+    language: 'TypeScript',
+    repoUrl: 'https://github.com/Muthiru/E2EApply',
+    demoUrl: 'https://e2e-apply.vercel.app/',
+    tags: ['featured', 'web', 'typescript', 'ai'],
+    featured: true,
+    updatedAt: '2026-11-27',
+    headline: 'AI-powered job application platform, from job discovery to outcome tracking.',
+    role: 'Solo full-stack build',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'Clerk', 'Gemini'],
+    impact: 'Helps job seekers evaluate role fit, prepare tailored applications, and keep the full application process organized.',
+    outcomes: [
+      'Built job tracking with structured role, company, location, salary, and requirements data.',
+      'Created a candidate profile that powers honest job match scoring.',
+      'Added tailored CV and cover letter generation based on the candidate’s saved experience.',
+      'Designed application status history to track progress from submission through outcome.',
+    ],
+    screenshot: '/e2eApply.png',
+    screenshotAlt: 'E2E Apply landing page showing job matching, tailored documents, and application tracking',
+  },
 {
     name: 'LiveStocka',
     description: "Turns scattered paper and spreadsheet livestock records into one searchable system for health history, breeding lineage, and farm-management workflows. I designed the data model around the actual relationships a farm needs to track - an animal's lineage, vet visits, and breeding history all reference each other instead of living in separate disconnected sheets.",

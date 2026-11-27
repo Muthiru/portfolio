@@ -31,7 +31,7 @@ function ProjectPreview({ project }: { project: Project }) {
           fill
           loading="lazy"
           sizes="(max-width: 700px) 100vw, (min-width: 1200px) 400px, 350px"
-          className="project-preview-image"
+          className={`project-preview-image${project.name === 'E2E Apply' ? ' project-preview-image-apply' : ''}`}
           style={{ objectFit: 'cover' }}
           onError={() => setImageFailed(true)}
         />
